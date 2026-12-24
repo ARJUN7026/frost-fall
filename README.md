@@ -13,5 +13,5 @@ Arrow keys / WASD. Press **P** to pause and **R** to restart. Your best score is
 ## Project
 
 - Game type: Slide beneath icy hazards and survive the blizzard.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
